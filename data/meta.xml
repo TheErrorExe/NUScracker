@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<app version="1">
+	<name>NUScracker</name>
+	<coder>TheErrorExe</coder>
+	<version>1.0</version>
+	<release_date>20261112000000</release_date>
+	<short_description>Download content from NUS!</short_description>
+	<long_description>WARNING: Backup your Wii and install BootMii/Priiloader before using this. A homebrew app for downloading content from NUS!</long_description>
+	<ahb_access/>
+</app>
